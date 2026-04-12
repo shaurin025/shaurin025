@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Hey+there%2C+I'm+Shaurin+%F0%9F%91%8B;Electronics+Engineer+%7C+Embedded+Developer;Microcontrollers%2C+IoT%2C+and+Software+Engineering!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Hey+there%2C+I'm+Shaurin;Electronics+Engineer+%7C+Embedded+Developer;Microcontrollers%2C+IoT%2C+and+Software+Engineering!" alt="Typing SVG" />
 </div>
 
-# 👋 Hi, I'm Shaurin Prajapati
+# Hi, I'm Shaurin Prajapati
 
-## 🚀 About Me  
+## About Me  
 I'm an **Electronics & Communication Engineering student** with a **Software Engineering minor**, passionate about:
 
 - Embedded Systems  
@@ -17,7 +17,21 @@ I enjoy building **real-world hardware + software solutions** and exploring **lo
 
 ---
 
-## 🛠️ Skills & Tools
+## Profile Badges
+
+<div align="center">
+
+![](https://komarev.com/ghpvc/?username=shaurinprajapati&style=for-the-badge)
+![](https://img.shields.io/github/followers/shaurinprajapati?style=for-the-badge)
+![](https://img.shields.io/github/stars/shaurinprajapati?style=for-the-badge)
+![](https://img.shields.io/github/last-commit/shaurinprajapati/shaurinprajapati?style=for-the-badge)
+![](https://img.shields.io/github/commit-activity/m/shaurinprajapati/shaurinprajapati?style=for-the-badge)
+
+</div>
+
+---
+
+## Skills & Tools
 
 ### Embedded Systems
 - Microcontrollers  
@@ -38,7 +52,7 @@ I enjoy building **real-world hardware + software solutions** and exploring **lo
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -66,21 +80,51 @@ I enjoy building **real-world hardware + software solutions** and exploring **lo
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shaurinprajapati&custom_title=Shaurin's%20GitHub%20Activity%20Graph&hide_border=true&border_radius=15&bg_color=000000&color=00FF00&line=00FF00&point=FFFFFF&area_color=000000&title_color=00FF00&area=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=shaurinprajapati&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shaurinprajapati&theme=highcontrast" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaurinprajapati&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🔧 Areas of Interest
+## GitHub Streak
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shaurinprajapati&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## GitHub Activity Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shaurinprajapati&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+---
+
+## GitHub Summary Cards
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shaurinprajapati&theme=tokyonight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shaurinprajapati&theme=tokyonight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shaurinprajapati&theme=tokyonight" />
+
+</div>
+
+---
+
+## Areas of Interest
 
 - Embedded Systems  
 - IoT Automation  
@@ -90,7 +134,7 @@ I enjoy building **real-world hardware + software solutions** and exploring **lo
 
 ---
 
-## 🎯 Current Focus
+## Current Focus
 
 - Embedded Systems Projects  
 - Microcontroller Programming  
@@ -99,7 +143,7 @@ I enjoy building **real-world hardware + software solutions** and exploring **lo
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
 <div align="center">
 
@@ -111,21 +155,8 @@ I enjoy building **real-world hardware + software solutions** and exploring **lo
 
 ---
 
-## 💡 Developer Wisdom
-
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-
-</div>
-
----
-
-⭐️ From **Shaurin Prajapati**  
-Building Embedded Systems & Software Solutions 🚀
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=65" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&text=Thanks%20for%20visiting&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=65" />
 
 </div>
