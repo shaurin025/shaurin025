@@ -21,11 +21,11 @@ I enjoy building **real-world hardware + software solutions** and exploring **lo
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=shaurinprajapati&style=for-the-badge)
-![](https://img.shields.io/github/followers/shaurinprajapati?style=for-the-badge)
-![](https://img.shields.io/github/stars/shaurinprajapati?style=for-the-badge)
-![](https://img.shields.io/github/last-commit/shaurinprajapati/shaurinprajapati?style=for-the-badge)
-![](https://img.shields.io/github/commit-activity/m/shaurinprajapati/shaurinprajapati?style=for-the-badge)
+![](https://komarev.com/ghpvc/?username=shaurin025&style=for-the-badge)
+![](https://img.shields.io/github/followers/shaurin025?style=for-the-badge)
+![](https://img.shields.io/github/stars/shaurin025?style=for-the-badge)
+![](https://img.shields.io/github/last-commit/shaurin025/shaurin025?style=for-the-badge)
+![](https://img.shields.io/github/commit-activity/m/shaurin025/shaurin025?style=for-the-badge)
 
 </div>
 
@@ -84,9 +84,9 @@ I enjoy building **real-world hardware + software solutions** and exploring **lo
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=shaurinprajapati&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=shaurin025&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaurinprajapati&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaurin025&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -96,7 +96,7 @@ I enjoy building **real-world hardware + software solutions** and exploring **lo
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shaurinprajapati&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shaurin025&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -106,7 +106,7 @@ I enjoy building **real-world hardware + software solutions** and exploring **lo
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shaurinprajapati&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shaurin025&theme=tokyo-night&hide_border=true"/>
 
 </div>
 
@@ -116,9 +116,9 @@ I enjoy building **real-world hardware + software solutions** and exploring **lo
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shaurinprajapati&theme=tokyonight" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shaurinprajapati&theme=tokyonight" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shaurinprajapati&theme=tokyonight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shaurin025&theme=tokyonight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shaurin025&theme=tokyonight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shaurin025&theme=tokyonight" />
 
 </div>
 
@@ -148,7 +148,7 @@ I enjoy building **real-world hardware + software solutions** and exploring **lo
 <div align="center">
 
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](#)
-[![GitHub](https://skillicons.dev/icons?i=github)](#)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/shaurin025)
 [![Twitter](https://skillicons.dev/icons?i=twitter)](#)
 
 </div>
