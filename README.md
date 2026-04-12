@@ -147,7 +147,7 @@ I enjoy building **real-world hardware + software solutions** and exploring **lo
 
 <div align="center">
 
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](#)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/shaurin-prajapati-227baa282/)
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/shaurin025)
 [![Twitter](https://skillicons.dev/icons?i=twitter)](#)
 
